@@ -20,7 +20,7 @@ jobs:
       - run: BASE_URL=http://127.0.0.1:8080 node --env-file=.env node_modules/@playwright/test/cli.js test
       - run: BASE_URL=http://127.0.0.1:8080 node --env-file=.env scripts/cache-check.cjs
       - name: Scan tested image
-        uses: aquasecurity/trivy-action@0.33.1
+        uses: aquasecurity/trivy-action@57a97c7e7821a5776cebc9bb87c984fa69cba8f1
         with:
           image-ref: parallax:local
           format: json
