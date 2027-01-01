@@ -1,0 +1,88 @@
+{
+  "twins": {
+    "example": {
+      "state": {
+        "cells": [
+          3,
+          5,
+          16
+        ],
+        "tick": 2,
+        "fault": true
+      },
+      "greedy": {
+        "target": [
+          12,
+          14,
+          16
+        ],
+        "distance": 0
+      },
+      "greedyGuaranteed": true,
+      "greedyValue": [
+        10,
+        3254
+      ],
+      "preferred": [
+        12,
+        5,
+        16
+      ],
+      "preferredValue": [
+        10,
+        3233
+      ],
+      "greedyOutcomes": [
+        {
+          "outcome": -1,
+          "reason": null,
+          "continuation": true
+        }
+      ]
+    },
+    "explanation": "Greedy minimizes total Manhattan distance to any assignment at next cue, considering legal full execution only. Exact policy considers all permitted outcomes and future cost."
+  },
+  "ferryman": {
+    "example": {
+      "state": {
+        "cells": [
+          10,
+          16,
+          13
+        ],
+        "tick": 4,
+        "fault": true
+      },
+      "greedy": {
+        "target": [
+          1,
+          7,
+          13
+        ],
+        "distance": 0
+      },
+      "greedyGuaranteed": true,
+      "greedyValue": [
+        6,
+        2074
+      ],
+      "preferred": [
+        10,
+        16,
+        13
+      ],
+      "preferredValue": [
+        6,
+        2048
+      ],
+      "greedyOutcomes": [
+        {
+          "outcome": -1,
+          "reason": null,
+          "continuation": true
+        }
+      ]
+    },
+    "explanation": "Greedy minimizes total Manhattan distance to any assignment at next cue, considering legal full execution only. Exact policy considers all permitted outcomes and future cost."
+  }
+}

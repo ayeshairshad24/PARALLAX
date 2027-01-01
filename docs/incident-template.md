@@ -1,0 +1,12 @@
+# Isolated incident report — fill after Compose workload
+- Run IDs / hardware / seed:
+- Healthy p50, p95 live reads, throughput, unexpected/intentional errors:
+- Outage start and stop/recovery timestamps:
+- Requests by replica; Prometheus alert and selected graph interval:
+- Observed symptom and request ID / show / version:
+- Journal reconciliation: unique accepted keys, acknowledged keys, accepted but unacknowledged, never accepted:
+- Corrective decision and rationale:
+- Restored traffic and journal state checks:
+- Redis failure latency/load impact, service health:
+- Limiting resource or missing measurement if threshold missed:
+- Dashboard screenshot / raw JSON references:

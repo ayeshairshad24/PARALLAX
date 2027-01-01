@@ -1,0 +1,35 @@
+{
+  "seed": 3012026,
+  "run": "local-pg-direct",
+  "outage": false,
+  "hardware": {
+    "platform": "linux",
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "logicalCPUs": 9,
+    "memoryBytes": 10451402752
+  },
+  "mix": {
+    "warmup": 100,
+    "total": 1000,
+    "reads": 800,
+    "decisions": 200,
+    "independentShows": 80,
+    "journalEntries": 200
+  },
+  "elapsedSeconds": 1.3476063589999998,
+  "throughput": 742.0564568588535,
+  "p50ms": 21.1843090000001,
+  "p95ms": 51.761908999999946,
+  "liveReadP95ms": 34.415422000000035,
+  "unexpected": 0,
+  "conflicts": 0,
+  "timeouts": 0,
+  "nodes": {
+    "east": 1000
+  },
+  "timeline": [],
+  "recoveryNodes": [],
+  "accepted": 200,
+  "acknowledged": 200,
+  "unacknowledged": 0
+}

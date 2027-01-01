@@ -1,0 +1,123 @@
+{
+  "score": {
+    "title": "Four-cube boundary",
+    "home": [
+      0,
+      2,
+      6,
+      8
+    ],
+    "blocked": [],
+    "seal": [
+      9
+    ],
+    "haze": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "cues": []
+  },
+  "scoreId": "4c6bd694771ab6c5",
+  "modelId": "fc752a9c200ee747",
+  "states": 30995,
+  "geometric": 63,
+  "guaranteed": 53,
+  "value": [
+    0,
+    3878
+  ],
+  "plannerElapsedMs": 20811,
+  "wallElapsedMs": 20861.006635,
+  "peakRssBytes": 306778112,
+  "peakHeapBytes": 128829184,
+  "concurrentReads": [
+    {
+      "ms": 5.880075000000005,
+      "calculationComplete": false
+    },
+    {
+      "ms": 5.492103999999983,
+      "calculationComplete": false
+    },
+    {
+      "ms": 4.637871000000018,
+      "calculationComplete": false
+    },
+    {
+      "ms": 5.316388999999958,
+      "calculationComplete": false
+    },
+    {
+      "ms": 5.079564000000005,
+      "calculationComplete": false
+    },
+    {
+      "ms": 5.194015000000036,
+      "calculationComplete": false
+    },
+    {
+      "ms": 4.689948999999956,
+      "calculationComplete": false
+    },
+    {
+      "ms": 4.496429000000035,
+      "calculationComplete": false
+    },
+    {
+      "ms": 4.454004999999825,
+      "calculationComplete": false
+    },
+    {
+      "ms": 6.110642000000098,
+      "calculationComplete": false
+    },
+    {
+      "ms": 4.496648999999934,
+      "calculationComplete": false
+    },
+    {
+      "ms": 4.557690999999977,
+      "calculationComplete": false
+    },
+    {
+      "ms": 5.764051000000109,
+      "calculationComplete": false
+    },
+    {
+      "ms": 4.155567000000019,
+      "calculationComplete": false
+    },
+    {
+      "ms": 4.085341999999855,
+      "calculationComplete": false
+    },
+    {
+      "ms": 4.21945299999993,
+      "calculationComplete": false
+    },
+    {
+      "ms": 10.01788600000009,
+      "calculationComplete": false
+    },
+    {
+      "ms": 5.311721999999918,
+      "calculationComplete": false
+    },
+    {
+      "ms": 4.980725999999777,
+      "calculationComplete": false
+    },
+    {
+      "ms": 5.149488000000019,
+      "calculationComplete": false
+    }
+  ],
+  "readsWhileCalculating": 20,
+  "readP95ms": 6.110642000000098
+}

@@ -1,0 +1,296 @@
+{
+  "placements": [
+    {
+      "tick": 2,
+      "sets": [],
+      "assignments": [],
+      "occupiedSets": 0,
+      "labelledAssignments": 0
+    },
+    {
+      "tick": 4,
+      "sets": [
+        [
+          10,
+          13,
+          16
+        ]
+      ],
+      "assignments": [
+        [
+          10,
+          13,
+          16
+        ],
+        [
+          10,
+          16,
+          13
+        ],
+        [
+          13,
+          10,
+          16
+        ],
+        [
+          13,
+          16,
+          10
+        ],
+        [
+          16,
+          10,
+          13
+        ],
+        [
+          16,
+          13,
+          10
+        ]
+      ],
+      "occupiedSets": 1,
+      "labelledAssignments": 6
+    },
+    {
+      "tick": 6,
+      "sets": [
+        [
+          1,
+          7,
+          13
+        ]
+      ],
+      "assignments": [
+        [
+          1,
+          7,
+          13
+        ],
+        [
+          1,
+          13,
+          7
+        ],
+        [
+          7,
+          1,
+          13
+        ],
+        [
+          7,
+          13,
+          1
+        ],
+        [
+          13,
+          1,
+          7
+        ],
+        [
+          13,
+          7,
+          1
+        ]
+      ],
+      "occupiedSets": 1,
+      "labelledAssignments": 6
+    },
+    {
+      "tick": 8,
+      "sets": [
+        [
+          0,
+          8,
+          13
+        ]
+      ],
+      "assignments": [
+        [
+          0,
+          8,
+          13
+        ],
+        [
+          0,
+          13,
+          8
+        ],
+        [
+          8,
+          0,
+          13
+        ],
+        [
+          8,
+          13,
+          0
+        ],
+        [
+          13,
+          0,
+          8
+        ],
+        [
+          13,
+          8,
+          0
+        ]
+      ],
+      "occupiedSets": 1,
+      "labelledAssignments": 6
+    }
+  ],
+  "uninterrupted": {
+    "scoreId": "a2fa39facb826ce3",
+    "modelId": "fc752a9c200ee747",
+    "states": 1,
+    "elapsedMs": 0,
+    "peakHeapBytes": 37925248,
+    "peakRssBytes": 110252032,
+    "geometric": 42,
+    "guaranteed": 0,
+    "plan": null
+  },
+  "guaranteed": {
+    "scoreId": "a2fa39facb826ce3",
+    "modelId": "fc752a9c200ee747",
+    "states": 1,
+    "elapsedMs": 1,
+    "peakHeapBytes": 26037496,
+    "peakRssBytes": 110100480,
+    "geometric": 42,
+    "guaranteed": 0,
+    "plan": null
+  },
+  "verified": {
+    "valid": true,
+    "value": null,
+    "entries": 31,
+    "independently": {
+      "root": null,
+      "states": 1
+    }
+  },
+  "concession": {
+    "possible": true,
+    "score": {
+      "title": "The Ferryman",
+      "home": [
+        0,
+        8,
+        13
+      ],
+      "blocked": [
+        5,
+        11
+      ],
+      "seal": [
+        0,
+        4,
+        8
+      ],
+      "haze": [
+        2,
+        12,
+        4,
+        10,
+        20,
+        6,
+        2,
+        3
+      ],
+      "cues": [
+        {
+          "tick": 2,
+          "masks": [
+            [
+              1,
+              4
+            ],
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              1,
+              4,
+              7
+            ]
+          ]
+        },
+        {
+          "tick": 4,
+          "masks": [
+            [
+              4
+            ],
+            [
+              3,
+              4,
+              5
+            ],
+            [
+              1,
+              4,
+              7
+            ]
+          ]
+        },
+        {
+          "tick": 6,
+          "masks": [
+            [
+              1,
+              4
+            ],
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              1,
+              4,
+              7
+            ]
+          ]
+        },
+        {
+          "tick": 8,
+          "masks": [
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              0,
+              4,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    "edits": [
+      [
+        2,
+        0,
+        5
+      ]
+    ],
+    "value": [
+      14,
+      4085
+    ],
+    "tested": 1,
+    "elapsedMs": 177,
+    "parentScore": "a2fa39facb826ce3"
+  }
+}

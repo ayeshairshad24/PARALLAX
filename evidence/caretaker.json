@@ -1,0 +1,126 @@
+{
+  "home": [
+    0,
+    2,
+    16
+  ],
+  "target": [
+    3,
+    2,
+    16
+  ],
+  "seal": [
+    0,
+    1,
+    2
+  ],
+  "full": {
+    "previous": [
+      0,
+      2,
+      8
+    ],
+    "current": [
+      1,
+      2,
+      8
+    ],
+    "visible": [
+      0,
+      1,
+      2,
+      8
+    ],
+    "fresh": [
+      1
+    ],
+    "persist": [
+      0
+    ],
+    "both": [
+      2,
+      8
+    ],
+    "previousRays": {
+      "0": [
+        "A"
+      ],
+      "2": [
+        "B"
+      ],
+      "8": [
+        "C"
+      ]
+    },
+    "currentRays": {
+      "1": [
+        "A"
+      ],
+      "2": [
+        "B"
+      ],
+      "8": [
+        "C"
+      ]
+    }
+  },
+  "stall": {
+    "previous": [
+      0,
+      2,
+      8
+    ],
+    "current": [
+      0,
+      2,
+      8
+    ],
+    "visible": [
+      0,
+      2,
+      8
+    ],
+    "fresh": [],
+    "persist": [],
+    "both": [
+      0,
+      2,
+      8
+    ],
+    "previousRays": {
+      "0": [
+        "A"
+      ],
+      "2": [
+        "B"
+      ],
+      "8": [
+        "C"
+      ]
+    },
+    "currentRays": {
+      "0": [
+        "A"
+      ],
+      "2": [
+        "B"
+      ],
+      "8": [
+        "C"
+      ]
+    }
+  },
+  "frames": [
+    [
+      0,
+      2,
+      8
+    ],
+    [
+      1,
+      2,
+      8
+    ]
+  ],
+  "explanation": "A moves from mark 0 to mark 1. The persistent mark 0 plus fresh mark 1 and B’s mark 2 reveal the seal. If A stalls, mark 1 never appears. The receipt identifies which exposure actually occurred."
+}

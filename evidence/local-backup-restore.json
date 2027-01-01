@@ -1,0 +1,12 @@
+{
+  "verified": true,
+  "method": "transactionally consistent logical application-table backup restored to PostgreSQL 17.12 separate cluster",
+  "tables": {
+    "show": 175,
+    "decision": 457,
+    "revocation": 3
+  },
+  "sha256": "6cccdef73c6f7cd6901ff32576dd890bc8a5a628918a8845fc77e5acd4d6ba80",
+  "restoreMatches": true,
+  "rawBackupExcluded": true
+}

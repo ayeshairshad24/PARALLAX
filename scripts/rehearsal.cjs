@@ -51,4 +51,11 @@ async function field(actions, id) {
 }
 module.exports = { request, login, field };
 if (require.main === module)
-  field(require("../data/premiere.json"), "show-" + Date.now());
+  field(
+    require(
+      process.env.SCORE === "tide"
+        ? "../data/encore.json"
+        : "../data/premiere.json",
+    ),
+    "show-" + Date.now(),
+  );

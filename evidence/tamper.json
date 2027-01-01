@@ -1,0 +1,5 @@
+{
+  "rejected": true,
+  "alteration": "Removed the last outcome from opening decision",
+  "firstRejectedClaim": "absent outcomes at 0:0:0:2:16\n\n2 !== 3\n"
+}

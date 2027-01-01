@@ -1,0 +1,14 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> parallax-studio@1.0.0 build
+> tsc && vite build web --outDir ../public --emptyOutDir
+
+vite v7.3.8 building client environment for production...
+transforming...
+✓ 29 modules transformed.
+rendering chunks...
+computing gzip size...
+../public/index.html                   0.41 kB │ gzip:  0.28 kB
+../public/assets/index-I3T_5M6B.css   15.75 kB │ gzip:  4.49 kB
+../public/assets/index-D0OLpc_E.js   285.07 kB │ gzip: 88.79 kB
+✓ built in 888ms

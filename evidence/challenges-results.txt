@@ -1,0 +1,11 @@
+twins verified [ 14, 4280 ] independent states 316
+ferryman verified [ 14, 4085 ] independent states 559
+matinee verified null concession [
+  [ 1, 1, 0 ],
+  [ 1, 1, 1 ],
+  [ 1, 2, 0 ],
+  [ 1, 2, 2 ],
+  [ 1, 2, 3 ],
+  [ 1, 2, 5 ]
+]
+ferryman-challenge verified null concession [ [ 2, 0, 5 ] ]

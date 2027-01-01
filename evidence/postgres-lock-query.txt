@@ -1,0 +1,61 @@
+{
+  "database": "PostgreSQL 17.12 on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 7.5.0-3ubuntu1~18.04) 7.5.0, 64-bit",
+  "lock": {
+    "blocked": {
+      "code": "55P03",
+      "ms": 501.121117
+    },
+    "unrelatedMs": 0.34576899999990474,
+    "scope": "transaction, show id before row lock"
+  },
+  "queryPlan": [
+    {
+      "Plan": {
+        "Node Type": "Index Scan",
+        "Parallel Aware": false,
+        "Async Capable": false,
+        "Scan Direction": "Forward",
+        "Index Name": "decision_show_version",
+        "Relation Name": "decision",
+        "Alias": "decision",
+        "Startup Cost": 0.29,
+        "Total Cost": 26.75,
+        "Plan Rows": 11,
+        "Plan Width": 108,
+        "Actual Startup Time": 0.007,
+        "Actual Total Time": 0.01,
+        "Actual Rows": 11,
+        "Actual Loops": 1,
+        "Index Cond": "(((show)::text = 'index-proof-1798777068471'::text) AND (version >= 5000) AND (version <= 5010))",
+        "Rows Removed by Index Recheck": 0,
+        "Shared Hit Blocks": 3,
+        "Shared Read Blocks": 0,
+        "Shared Dirtied Blocks": 0,
+        "Shared Written Blocks": 0,
+        "Local Hit Blocks": 0,
+        "Local Read Blocks": 0,
+        "Local Dirtied Blocks": 0,
+        "Local Written Blocks": 0,
+        "Temp Read Blocks": 0,
+        "Temp Written Blocks": 0
+      },
+      "Planning": {
+        "Shared Hit Blocks": 79,
+        "Shared Read Blocks": 0,
+        "Shared Dirtied Blocks": 0,
+        "Shared Written Blocks": 0,
+        "Local Hit Blocks": 0,
+        "Local Read Blocks": 0,
+        "Local Dirtied Blocks": 0,
+        "Local Written Blocks": 0,
+        "Temp Read Blocks": 0,
+        "Temp Written Blocks": 0
+      },
+      "Planning Time": 0.157,
+      "Triggers": [],
+      "Execution Time": 0.019
+    }
+  ],
+  "syntheticRows": 10000,
+  "note": "Synthetic rows and benchmark show rolled back; index enables range lookup/order, with additional per-event index writes."
+}

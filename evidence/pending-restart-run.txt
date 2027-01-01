@@ -1,0 +1,2 @@
+Pending proof saved: version 2; restart an API replica before resume.
+Recovery verified; operator recorded version 3

@@ -1,0 +1,12 @@
+{
+  "verified": true,
+  "version": 1,
+  "legacyRows": 1,
+  "legacyKey": "baseline-open",
+  "migration": [
+    {
+      "name": "UpgradeJournal1700000000000"
+    }
+  ],
+  "immutability": "Historical decisions are immutable"
+}

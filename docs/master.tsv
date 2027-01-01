@@ -1,0 +1,23 @@
+ID	Requirement	Status	Evidence
+P01	Objective and implementation	☑️ Implemented; awaiting lab verification	Complete project candidate; external deployment actions remain
+P02	Read paper and starter	✅ Verified	All nine PDF pages and entire starter inspected
+P03	Dual tracking	✅ Verified	Both trackers maintained and audited
+P04	Prerequisites	✅ Verified	Node/npm/Git/Docker/Compose checks provided
+P05	Windows restrictions	✅ Verified	Regular Windows PowerShell; no admin requirement
+P06	Simultaneous work	✅ Verified	Prerequisites provided before implementation
+P07	Essential questions	✅ Verified	External duties communicated, no secrets requested
+P08	Efficient workflow	✅ Verified	Single workflow; reused starter; essential tests
+P09	Visible progress	✅ Verified	Requirement-specific progress updates and measured results
+P10	Scope control	✅ Verified	Required stack only; no external data or paid service
+P11	Premium frontend	✅ Verified	Desktop/mobile screenshot review and three passed browser journeys
+P12	Backend and exact algorithm	✅ Verified	Independent exact algorithm/oracle/proof evidence
+P13	Real PostgreSQL	✅ Verified	Real PostgreSQL 17.12 two independent processes, migration/transaction/restore evidence
+P14	Authentication/security	✅ Verified	Bcrypt/JWT, expiry/revocation, guards, DTOs, role validation
+P15	Testing	☑️ Implemented; awaiting lab verification	65 automated cases passed; lab Redis path pending
+P16	Deployment	☑️ Implemented; awaiting lab verification	Compose, health, monitoring, migration configured; unavailable Docker runtime
+P17	Prevent failures	✅ Verified	README/runbook, recovery test and version-safe cache
+P18	Git/engineering	⚠️ External verification pending	Baseline Git history, CI config, stories/ADR; external board/approval/registry
+P19	Postman/report	✅ Verified	Postman plus environment template; exam PDF and concise evidence
+P20	Runnable ZIP	☑️ Implemented; awaiting lab verification	Final ZIP verified locally; lab evidence still required
+P21	Windows commands	✅ Verified	README and final compact Windows guide
+P22	Final audit	⚠️ External verification pending	Final audit identifies all unverified external items

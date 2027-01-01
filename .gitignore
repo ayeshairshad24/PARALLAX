@@ -8,3 +8,8 @@ coverage
 *.log
 
 exports/
+
+test-results/
+playwright-report/
+*.backup
+*.dump

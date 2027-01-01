@@ -1,0 +1,24 @@
+✔ missing credentials 401 (241.797796ms)
+✔ wrong password 401 (74.611034ms)
+✔ unknown properties 400 (10.329944ms)
+✔ denied authority 403 across replicas (19.374589ms)
+✔ opening and replay original response (233.804255ms)
+✔ competing versioned queues accept exactly one (231.458538ms)
+✔ historic pending receipt is read by either replica (18.118434ms)
+✔ private preview never mutates stage (6.938113ms)
+✔ pending cannot be replaced (4.146384ms)
+✔ operator records and replay queue returns original Pending (21.653628ms)
+✔ latest history and invalid version (10.239314ms)
+✔ invalid record payload fails and leaves journal unchanged (4.554005ms)
+✔ deployed predictor agrees with recorded offline predictions (8.671115ms)
+✔ sign-out revokes session across replicas (79.836257ms)
+✔ separate drafts preserve original and link revision (304.800337ms)
+✔ expired signed session denied across replicas (29.952004ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 16
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1416.565664

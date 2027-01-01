@@ -1,0 +1,59 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> parallax-studio@1.0.0 test
+> node --test tests/*.test.cjs
+
+✔ cell 0 coordinates (1.355284ms)
+✔ cell 17 coordinates (0.098998ms)
+✔ projection merges shared ray (0.128422ms)
+✔ three distinct screen equations (0.118729ms)
+✔ labelled ray attribution (0.207671ms)
+✔ valid supplied score (0.345488ms)
+✔ duplicate home rejected (0.158538ms)
+✔ blocked opening rejected (0.172218ms)
+✔ duplicate cue pixels rejected (0.144136ms)
+✔ cue outside horizon rejected (0.232219ms)
+✔ unattainable well-formed mask accepted for analysis (0.133401ms)
+✔ invalid haze rejected (0.081602ms)
+✔ caretaker full union reveals seal (0.763906ms)
+✔ caretaker stall hides seal (0.487973ms)
+✔ distinguish new persistent and shared marks (0.156414ms)
+✔ row wrap movement rejected (0.209464ms)
+✔ valid adjacent movement (0.111487ms)
+✔ two cubes swap rejected (0.05277ms)
+✔ vacated cell legal at full execution (0.077586ms)
+✔ vacated cell collision on stall rejected (0.417767ms)
+✔ stationary request can advance beat (0.215193ms)
+✔ stationary cube cannot stall (0.201974ms)
+✔ stall consumes allowance and energy requested (0.217186ms)
+✔ fault status persists after later full execution (0.456565ms)
+✔ second stall rejected (0.270146ms)
+✔ cue extra pixels are violations (0.175704ms)
+✔ closing labels cannot exchange (0.196074ms)
+✔ vertical move costs 2 (0.132168ms)
+✔ fresh marks only drive contrast (0.168523ms)
+✔ probability agrees with independent equation (0.109965ms)
+✔ static assignments factor 3 factorial (4.267435ms)
+✔ same-name labelled state distinguishes order (0.113029ms)
+✔ exact Twins known target and energy (99.37506ms)
+✔ independent verifier validates success/worst cost (126.627621ms)
+✔ tampered proof rejects missing branch (76.107712ms)
+✔ impossible early cue yields independent losing proof (191.951678ms)
+✔ minimum early concession has six toggles (99.751415ms)
+✔ seeded small synthetic optimum agrees (24.16755ms)
+✔ opening version zero and Dark (0.298108ms)
+✔ wrong desk forbidden (0.569955ms)
+✔ extra action payload denied (0.169494ms)
+✔ open increments once and leaves input immutable (0.288043ms)
+✔ queue reserves without moving or charging (0.529104ms)
+✔ record returns Live at next version (0.6791ms)
+✔ cannot publish without review (0.199249ms)
+✔ all four projections in state view (0.313411ms)
+ℹ tests 46
+ℹ suites 0
+ℹ pass 46
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 862.256311
